@@ -5,15 +5,17 @@ edition = "2024"
 
 [dependencies]
 actix-web = "4.4.1"
-serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
+serde = { version = "1.0.136", features = ["derive"] }
+serde_json = "1.0.79"
 dotenv = "0.15"
-chrono = { version = "0.4", features = ["serde"] }
-jsonwebtoken = "8.3.0"
-argon2 = "0.5"
+chrono = { version = "0.4.31", features = ["serde"] }
+jsonwebtoken = "9.2.0"
+argon2 = "0.5.2"
+uuid = { version = "1.8.0", features = ["v4","serde"] }
+
 
 # SQLX for database interaction
-sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "macros", "time"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "postgres", "macros", "time","chrono","uuid"] } 
 tokio = { version = "1.25", features = ["full"] }
 
 [dev-dependencies]
